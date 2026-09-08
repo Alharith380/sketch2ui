@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محول مخططات واجهة المستخدم - Sketch2UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>محول مخططات واجهة المستخدم إلى HTML</h1>
+            <div class="api-key-container">
+                <input type="password" id="apiKeyInput" placeholder="أدخل مفتاح Google AI Studio API هنا">
+                <button class="btn btn-primary" onclick="saveApiKey()">حفظ المفتاح</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn btn-primary" onclick="generateHTML()">توليد HTML</button>
+            <button class="btn btn-secondary" onclick="clearCanvas()">مسح الرسم</button>
+            <button class="btn btn-success" onclick="copyToClipboard()">نسخ الكود</button>
+            <button class="btn btn-danger" onclick="undoLastStroke()">تراجع</button>
+        </div>
+
+        <div class="main-content">
+            <div class="drawing-section">
+                <div class="canvas-container">
+                    <canvas id="sketchCanvas"></canvas>
+                </div>
+            </div>
+
+            <div class="output-section">
+                <div class="tab-container">
+                    <div class="tab active" onclick="switchTab('code')">الكود الناتج</div>
+                    <div class="tab" onclick="switchTab('preview')">معاينة مباشرة</div>
+                </div>
+
+                <div id="codeTab" class="tab-content active">
+                    <textarea id="codeOutput" readonly></textarea>
+                </div>
+
+                <div id="previewTab" class="tab-content">
+                    <iframe id="previewFrame"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <div id="statusMessage" class="status loading">جاري معالجة الرسم...</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
