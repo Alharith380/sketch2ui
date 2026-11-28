@@ -1,5 +1,7 @@
 # Sketch2UI
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 أداة بسيطة لتحويل الرسومات اليدوية إلى كود HTML و CSS باستخدام الذكاء الاصطناعي.
 
 ## كيف تشتغل؟
@@ -24,3 +26,7 @@
 - المفتاح يُحفظ في المتصفح فقط (localStorage)
 - يشتغل بشكل أفضل مع مخططات بسيطة
 - يدعم الواجهات العربية (RTL)
+
+## الترخيص
+
+MIT — انظر [LICENSE](LICENSE).
